@@ -3,7 +3,7 @@ const readline = require('readline-sync');
 const nota = readline.question('Informe sua nota: ');
 
 
-if (nota < 0 && nota > 100) {
+if (nota < 0 || nota > 100) {
     console.log(`Nota Inválida`);
 } else if (nota >= 90 && nota <= 100) {
     console.log(`Conceito A`);
